@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepatu Erutd - Toko Sepatu Berkualitas Tinggi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c;
+            --accent-color: #3498db;
+            --light-color: #white;
+            --dark-color: #1a1a1a;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-center h2:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background-color: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--secondary-color);
+            color: var(--secondary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary-color);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(44, 62, 80, 0.9) 0%, rgba(52, 73, 94, 0.8) 100%), url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .shoe-3d {
+            position: absolute;
+            right: 10%;
+            bottom: 0;
+            width: 600px;
+            height: 400px;
+            background-image: url('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center bottom;
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+            transform: perspective(1000px) rotateY(-20deg);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: perspective(1000px) rotateY(-20deg) translateY(0); }
+            50% { transform: perspective(1000px) rotateY(-20deg) translateY(-20px); }
+        }
+
+        /* Section Styling */
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Products Section */
+        .product-categories {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .category-btn {
+            padding: 10px 25px;
+            background-color: #f1f1f1;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .category-btn.active, .category-btn:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .product-card.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-img {
+            height: 220px;
+            background-color: #f5f5f5;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-category {
+            display: inline-block;
+            padding: 5px 10px;
+            background-color: #f1f1f1;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            opacity: 0;
+            transform: scale(0.9);
+            transition: var(--transition);
+        }
+
+        .gallery-item.animated {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Testimonials */
+        .testimonials-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: var(--transition);
+        }
+
+        .testimonial-card.animated {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .testimonial-card:nth-child(even) {
+            transform: translateX(50px);
+        }
+
+        .testimonial-card:nth-child(even).animated {
+            transform: translateX(0);
+        }
+
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Payment Methods */
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .payment-method {
+            text-align: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .payment-method.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .payment-icon {
+            width: 80px;
+            height: 80px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 2rem;
+            color: var(--primary-color);
+            box-shadow: var(--shadow);
+        }
+
+        /* Contact & Location */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .map-container {
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            background-color: #ddd;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #2ecc71;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 5px;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 10000;
+            transform: translateX(150%);
+            transition: transform 0.5s ease;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            h1 { font-size: 3rem; }
+            h2 { font-size: 2.2rem; }
+            .shoe-3d { width: 400px; height: 300px; right: 5%; }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 0;
+                box-shadow: var(--shadow);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            .hero h1 { font-size: 2.5rem; }
+            .shoe-3d { display: none; }
+            .hero-content { text-align: center; }
+        }
+
+        @media (max-width: 576px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            section { padding: 60px 0; }
+            .btn { padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">SepatuErutd<span>Premium</span></a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#produk-lokal">Produk lokal</a></li>
+                    <li><a href="#produk-premium">Produk Premium</a></li>
+                    <li><a href="#produk-luar">Produk Luar</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#testimoni">Testimoni</a></li>
+                    <li><a href="#pembayaran">Pembayaran</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#lokasi">Lokasi</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>HOME Sepatu Premium ERUTD M THALIF Terbaik untuk Gaya Hidup Anda</h1>
+                <p>Kami menyediakan koleksi sepatu lokal, premium, dan internasional dengan kualitas terbaik. Dapatkan kenyamanan dan gaya terbaru hanya di toko kami.</p>
+                <a href="#produk-premium" class="btn">Lihat Koleksi</a>
+                <a href="#tentang" class="btn btn-outline">Tentang Kami</a>
+            </div>
+        </div>
+        <div class="shoe-3d"></div>
+    </section>
+
+    <!-- Produk Lokal -->
+    <section id="produk-lokal">
+        <div class="container">
+            <h2 class="text-center">Produk Lokal</h2>
+            <p class="text-center">Kami bangga mempersembahkan produk sepatu lokal dengan kualitas terbaik dan desain yang mengikuti tren terkini.</p>
+            
+            <div class="product-categories">
+                <div class="category-btn active" data-category="all">Semua</div>
+                <div class="category-btn" data-category="casual">Casual</div>
+                <div class="category-btn" data-category="olahraga">Olahraga</div>
+                <div class="category-btn" data-category="formal">Formal</div>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Produk akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk Premium -->
+    <section id="produk-premium" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="text-center">Produk Premium</h2>
+            <p class="text-center">Koleksi sepatu premium dengan bahan terbaik, desain eksklusif, dan kualitas yang tak tertandingi.</p>
+            
+            <div class="products-grid">
+                <!-- Produk akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk Luar Negeri -->
+    <section id="produk-luar">
+        <div class="container">
+            <h2 class="text-center">Produk Luar Negeri</h2>
+            <p class="text-center">Brand internasional ternama dengan kualitas dunia yang sudah diakui secara global.</p>
+            
+            <div class="products-grid">
+                <!-- Produk akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri">
+        <div class="container">
+            <h2 class="text-center">Galeri Foto</h2>
+            <p class="text-center">Lihat koleksi sepatu premium kami dari berbagai angle dan gaya.</p>
+            
+            <div class="gallery-grid">
+                <!-- Galeri akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni Pelanggan -->
+    <section id="testimoni" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="text-center">Testimoni Pelanggan</h2>
+            <p class="text-center">Apa kata pelanggan tentang pengalaman berbelanja di toko kami.</p>
+            
+            <div class="testimonials-container">
+                <!-- Testimoni akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Metode Pembayaran -->
+    <section id="pembayaran">
+        <div class="container">
+            <h2 class="text-center">Metode Pembayaran</h2>
+            <p class="text-center">Kami menyediakan berbagai metode pembayaran untuk kenyamanan Anda.</p>
+            
+            <div class="payment-methods">
+                <!-- Metode pembayaran akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang">
+        <div class="container">
+            <h2 class="text-center">Tentang Kami</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <p>SepatuPremium adalah toko sepatu online yang berkomitmen untuk menyediakan sepatu berkualitas tinggi dengan desain terbaik untuk pelanggan kami. Didirikan pada tahun 2015, kami telah melayani ribuan pelanggan di seluruh Indonesia.</p>
+                <p>Kami menawarkan berbagai jenis sepatu mulai dari produk lokal berkualitas, sepatu premium dengan bahan terbaik, hingga brand internasional ternama. Setiap produk yang kami jual melalui proses seleksi ketat untuk memastikan kualitas terbaik.</p>
+                <p>Visi kami adalah menjadi toko sepatu online terpercaya di Indonesia dengan memberikan pengalaman berbelanja yang menyenangkan dan produk yang memuaskan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi Toko -->
+    <section id="lokasi" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="text-center">Lokasi Toko</h2>
+            <p class="text-center">Kunjungi toko fisik kami untuk pengalaman berbelanja yang lebih personal.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Alamat Toko</h4>
+                            <p>Jl.pemancungan padang<br>dekat mesjid darussallam Lt. 3, No. 45</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Jumat: 12:00 - 1:00 WIB<br>Sabtu - Minggu: 13:00 - 10:00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>+62 21 1234 1234</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <!-- Peta akan ditampilkan di sini -->
+                    <div style="width: 100%; height: 100%; background-color: #3498db; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                        <div style="text-align: center; padding: 20px;">
+                            <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                            <p>Peta Lokasi Toko</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+        <div class="container">
+            <h2 class="text-center">Hubungi Kami</h2>
+            <p class="text-center">Jika Anda memiliki pertanyaan atau butuh bantuan, jangan ragu untuk menghubungi kami.</p>
+            
+            <div class="contact-grid">
+                <div>
+                    <form id="contactForm">
+                        <div style="margin-bottom: 20px;">
+                            <label for="name" style="display: block; margin-bottom: 8px; font-weight: 500;">Nama Lengkap</label>
+                            <input type="text" id="name" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Poppins', sans-serif;" required>
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label for="email" style="display: block; margin-bottom: 8px; font-weight: 500;">Email</label>
+                            <input type="email" id="email" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Poppins', sans-serif;" required>
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label for="message" style="display: block; margin-bottom: 8px; font-weight: 500;">Pesan</label>
+                            <textarea id="message" rows="5" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Poppins', sans-serif;" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@sepatupremium.com</p>
+                            <p>sales@sepatupremium.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div>
+                            <h4>Customer Service</h4>
+                            <p>+62 21 9876 5432</p>
+                            <p>Buka 24/7 untuk pertanyaan dan dukungan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SepatuPremium</h3>
+                    <p>Toko sepatu online terpercaya dengan koleksi terlengkap dan kualitas terbaik. Kami berkomitmen memberikan pengalaman berbelanja terbaik untuk Anda.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Kategori Produk</h3>
+                    <ul>
+                        <li><a href="#produk-lokal">Produk Lokal</a></li>
+                        <li><a href="#produk-premium">Produk Premium</a></li>
+                        <li><a href="#produk-luar">Produk Luar Negeri</a></li>
+                        <li><a href="#galeri">Galeri Foto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informasi</h3>
+                    <ul>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="#pembayaran">Metode Pembayaran</a></li>
+                        <li><a href="#lokasi">Lokasi Toko</a></li>
+                        <li><a href="#kontak">Kontak Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Layanan Pelanggan</h3>
+                    <ul>
+                        <li><a href="#">Cara Pemesanan</a></li>
+                        <li><a href="#">Pengiriman & Pengembalian</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 SepatuPremium. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="notification-content">
+            <p>Pesanan COD berhasil! Barang akan segera dikirim ke alamat Anda.</p>
+        </div>
+    </div>
+
+    <script>
+        // Data produk
+        const products = {
+            lokal: [
+                { id: 1, name: "Sepatu Casual Lokal", price: "Rp 250.000", category: "casual", image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 2, name: "Sepatu Olahraga Lokal", price: "Rp 350.000", category: "olahraga", image: "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 3, name: "Sepatu Formal Lokal", price: "Rp 400.000", category: "formal", image: "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 4, name: "Sepatu Santai Lokal", price: "Rp 200.000", category: "casual", image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 4, name: "Sepatu joging Lokal", price: "Rp 400.000", category: "casual", image: "produk5.jpg" }
+            ],
+            premium: [
+                { id: 5, name: "Sepatu Kulit Premium", price: "Rp 1.200.000", category: "premium", image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 6, name: "Sepatu Sneakers Premium", price: "Rp 950.000", category: "premium", image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 7, name: "Sepatu Limited Edition", price: "Rp 2.500.000", category: "premium", image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 8, name: "Sepatu Designer Premium", price: "Rp 3.000.000", category: "premium", image: "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" }
+            ],
+            luar: [
+                { id: 9, name: "Sepatu Brand Internasional A", price: "Rp 1.800.000", category: "internasional", image: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 10, name: "Sepatu Brand Internasional B", price: "Rp 2.200.000", category: "internasional", image: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 11, name: "Sepatu Brand Internasional C", price: "Rp 1.500.000", category: "internasional", image: "https://images.unsplash.com/photo-1600185365656-66d7f2a79688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" },
+                { id: 12, name: "Sepatu Brand Internasional D", price: "Rp 2.800.000", category: "internasional", image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" }
+            ]
+        };
+
+        // Data galeri
+        const galleryImages = [
+            "https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1600185365656-66d7f2a79688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1605348532760-6753d2c43329?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+        ];
+
+        // Data testimoni
+        const testimonials = [
+            { name: "Andi Wijaya", text: "Kualitas sepatu premium di sini benar-benar sesuai harganya. Bahan berkualitas tinggi dan nyaman dipakai seharian.", avatar: "A", rating: 5 },
+            { name: "Sari Dewi", text: "Pengiriman cepat dan packing rapi. Sepatu yang saya beli persis seperti di gambar. Sangat puas dengan pelayanannya!", avatar: "S", rating: 5 },
+            { name: "Budi Santoso", text: "Sudah beberapa kali belanja di sini, baik produk lokal maupun impor. Semuanya berkualitas dan awet. Recommended!", avatar: "B", rating: 4 },
+            { name: "Rina Handayani", text: "Metode pembayaran lengkap dan prosesnya mudah. Barang sampai dengan selamat. Terima kasih SepatuPremium!", avatar: "R", rating: 5 }
+        ];
+
+        // Data metode pembayaran
+        const paymentMethods = [
+            { name: "Transfer Bank", icon: "fas fa-university" },
+            { name: "E-Wallet", icon: "fas fa-wallet" },
+            { name: "Kartu Kredit", icon: "fas fa-credit-card" },
+            { name: "COD (Bayar di Tempat)", icon: "fas fa-money-bill-wave" },
+            { name: "Cicilan", icon: "fas fa-calendar-alt" }
+        ];
+
+        // Fungsi untuk menampilkan produk
+        function renderProducts() {
+            // Produk lokal
+            const lokalContainer = document.querySelector('#produk-lokal .products-grid');
+            produkLokalHTML = '';
+            products.lokal.forEach(product => {
+                produkLokalHTML += `
+                    <div class="product-card" data-category="${product.category}">
+                        <div class="product-img" style="background-image: url('${product.image}')"></div>
+                        <div class="product-content">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-title">${product.name}</h3>
+                            <p class="product-price">${product.price}</p>
+                            <div class="product-actions">
+                                <button class="btn" onclick="buyProduct('${product.name}')">Beli Sekarang</button>
+                                <button class="btn btn-outline" onclick="showCodNotification()">COD</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            lokalContainer.innerHTML = produkLokalHTML;
+
+            // Produk premium
+            const premiumContainer = document.querySelector('#produk-premium .products-grid');
+            produkPremiumHTML = '';
+            products.premium.forEach(product => {
+                produkPremiumHTML += `
+                    <div class="product-card">
+                        <div class="product-img" style="background-image: url('${product.image}')"></div>
+                        <div class="product-content">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-title">${product.name}</h3>
+                            <p class="product-price">${product.price}</p>
+                            <div class="product-actions">
+                                <button class="btn" onclick="buyProduct('${product.name}')">Beli Sekarang</button>
+                                <button class="btn btn-outline" onclick="showCodNotification()">COD</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            premiumContainer.innerHTML = produkPremiumHTML;
+
+            // Produk luar negeri
+            const luarContainer = document.querySelector('#produk-luar .products-grid');
+            produkLuarHTML = '';
+            products.luar.forEach(product => {
+                produkLuarHTML += `
+                    <div class="product-card">
+                        <div class="product-img" style="background-image: url('${product.image}')"></div>
+                        <div class="product-content">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-title">${product.name}</h3>
+                            <p class="product-price">${product.price}</p>
+                            <div class="product-actions">
+                                <button class="btn" onclick="buyProduct('${product.name}')">Beli Sekarang</button>
+                                <button class="btn btn-outline" onclick="showCodNotification()">COD</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            luarContainer.innerHTML = produkLuarHTML;
+        }
+
+        // Fungsi untuk menampilkan galeri
+        function renderGallery() {
+            const galleryContainer = document.querySelector('.gallery-grid');
+            let galleryHTML = '';
+            galleryImages.forEach(image => {
+                galleryHTML += `
+                    <div class="gallery-item">
+                        <img src="${image}" alt="Sepatu Premium">
+                    </div>
+                `;
+            });
+            galleryContainer.innerHTML = galleryHTML;
+        }
+
+        // Fungsi untuk menampilkan testimoni
+        function renderTestimonials() {
+            const testimonialsContainer = document.querySelector('.testimonials-container');
+            let testimonialsHTML = '';
+            testimonials.forEach(testimonial => {
+                let stars = '';
+                for (let i = 0; i < 5; i++) {
+                    if (i < testimonial.rating) {
+                        stars += '<i class="fas fa-star" style="color: #f1c40f;"></i>';
+                    } else {
+                        stars += '<i class="far fa-star" style="color: #f1c40f;"></i>';
+                    }
+                }
+                
+                testimonialsHTML += `
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>${testimonial.text}</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background-color: #${Math.floor(Math.random()*16777215).toString(16)}; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; font-weight: bold;">
+                                ${testimonial.avatar}
+                            </div>
+                            <div>
+                                <h4>${testimonial.name}</h4>
+                                <div>${stars}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            testimonialsContainer.innerHTML = testimonialsHTML;
+        }
+
+        // Fungsi untuk menampilkan metode pembayaran
+        function renderPaymentMethods() {
+            const paymentContainer = document.querySelector('.payment-methods');
+            let paymentHTML = '';
+            paymentMethods.forEach(method => {
+                paymentHTML += `
+                    <div class="payment-method">
+                        <div class="payment-icon">
+                            <i class="${method.icon}"></i>
+                        </div>
+                        <h4>${method.name}</h4>
+                    </div>
+                `;
+            });
+            paymentContainer.innerHTML = paymentHTML;
+        }
+
+        // Fungsi untuk notifikasi COD
+        function showCodNotification() {
+            const notification = document.getElementById('notification');
+            notification.classList.add('show');
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 5000);
+        }
+
+        // Fungsi untuk membeli produk
+        function buyProduct(productName) {
+            alert(`Terima kasih! Anda telah memesan ${productName}. Silakan lanjutkan ke halaman pembayaran.`);
+        }
+
+        // Animasi scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.product-card, .gallery-item, .testimonial-card, .payment-method');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.classList.add('animated');
+                }
+            });
+        }
+
+        // Filter produk berdasarkan kategori
+        function setupProductFilters() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Hapus active class dari semua tombol
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    // Tambah active class ke tombol yang diklik
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    const productCards = document.querySelectorAll('#produk-lokal .product-card');
+                    
+                    productCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        }
+
+        // Mobile menu toggle
+        function setupMobileMenu() {
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                this.querySelector('i').classList.toggle('fa-bars');
+                this.querySelector('i').classList.toggle('fa-times');
+            });
+            
+            // Tutup menu mobile saat klik link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                });
+            });
+        }
+
+        // Header scroll effect
+        function setupHeaderScroll() {
+            const header = document.getElementById('header');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        }
+
+        // Form submission
+        function setupContactForm() {
+            const contactForm = document.getElementById('contactForm');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Terima kasih! Pesan Anda telah berhasil dikirim. Kami akan menghubungi Anda segera.');
+                contactForm.reset();
+            });
+        }
+
+        // Inisialisasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProducts();
+            renderGallery();
+            renderTestimonials();
+            renderPaymentMethods();
+            setupProductFilters();
+            setupMobileMenu();
+            setupHeaderScroll();
+            setupContactForm();
+            
+            // Animasi awal
+            setTimeout(() => {
+                animateOnScroll();
+            }, 500);
+            
+            // Event listener untuk scroll
+            window.addEventListener('scroll', animateOnScroll);
+        });
+    </script>
+</body>
+</html>
